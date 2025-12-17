@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.nav-1{
+    height: 40px;
+    background-color: darkgray;
+    text-align: center;
+    align-items: center;
+}
+.nav-1 a{
+    color: whitesmoke;
+    text-decoration: none;
+    /* transform: translateY(50px); */
+}
+
+.nav-1 a:hover{
+    text-decoration: underline;
+    color: black;
+    /* font-size: 17px; */
+    text-transform: uppercase;
+}
+
+.nav{
+    height: 100px;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.logo{
+    height: 90px;
+    width: 90px;
+    /* background-color: aqua; */
+}
+
+.logo img{
+    height: 100%;
+    width: 100px;
+}
+
+.menu{
+    height: 40px;
+    width: 390px;
+    /* background-color: teal; */
+    gap: 30px;
+    transform: translateY(30px);
+    margin-left: 50px;
+}
+
+.menu-btn{
+    height: 30px;
+    width: 80px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(198, 31, 153);
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+.menu a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.menu button:hover{
+    background-color: rgb(46, 24, 60);
+    transition: 2s;
+}
+
+.menu-btn1{
+    height: 30px;
+    width: 120px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(198, 31, 153);
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+.contact-c{
+    height: 400px;
+    width: 90%;
+    margin: auto;
+    background-color:rgb(46, 24, 60);
+    /* margin-top: 20px; */
+    display: flex;
+    color: whitesmoke;
+}
+
+.contact-p{
+    height: 300px;
+    width: 45%;
+    /* background-color:cornsilk; */
+    margin: auto;
+}
+
+.contact-image{
+    height: 100%;
+    width: 50%;
+    background-color: darkgrey;
+}
+.contact-image img{
+    height: 100%;
+    width: 100%;
+}
+
+.contactp{
+    margin-top: 40px;
+    font-weight: 500;
+    font-size: 20px;
+    transform: translateX(50px);
+}
+
+.contactp2{
+    transform: translateX(10px);
+    font-size: 18px;
+}
+
+.form{
+    width: 70%;
+    margin: auto;
+    margin-top: 40px;
+    /* border: 2px solid grey; */
+}
+
+@media (max-width:768px){
+    .nav{
+        flex-direction: column;
+        background: none;
+    }
+    /* .logo{
+        margin-right: 80%;
+    } */
+    .menu{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        transform: translateY(-20px);
+    }
+    .contact-c{
+        margin-top: 50px;
+        flex-direction: column;
+    }
+    .contact-image{
+        display: none;
+    }
+}
